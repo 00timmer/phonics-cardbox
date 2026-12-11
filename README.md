@@ -15,3 +15,7 @@ cd ~/Downloads/apps/phonics-web && git add -A && git commit -m "Update" && git p
 ```
 
 `build_app.py` 同时生成 claude.ai 版（`phonics/Luca-卡盒.html`）和这个网页版。用法：iPad Safari 添加到主屏幕；投电视用 AirPlay 屏幕镜像。
+
+## AI 故事小助手
+
+右下角 ✨ AI：用 Luca 已经学过的词编小故事、出练读句子、建议下一步练什么。只有点 AI 时才会把学过的词发给 AI（经 Cloudflare Worker 转到 NVIDIA），网页里没有任何 API 钥匙。

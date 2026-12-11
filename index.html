@@ -753,6 +753,10 @@ document.addEventListener('keydown', e => {
   if (e.target.id === 'neww' && e.key === 'Enter') { e.preventDefault(); document.querySelector('[data-act="add"][data-b="1"]').click(); }
   if (e.key === 'Escape') { if (!$('#sheet').hidden) closeSheet(); }
 });
+// 给 AI 助手用：已经学过（不在待学队列里）的词
+window.LUCA = { learned: () => Object.keys(state.cards).filter(id => state.cards[id].b && state.cards[id].b !== 'q' && CAT[id] && CAT[id].kind !== 'L').map(id => CAT[id].text) };
 render();
 })();
-</script>
+</script><script src="ai-app.js"></script>
+<script src="ai.js"></script>
+
